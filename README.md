@@ -91,9 +91,9 @@ El tiempo evoluciona en pasos discretos (*ticks*) siguiendo un esquema de **actu
 * `models/axelrod_static_model.nlogox`
   Archivo de NetLogo que implementa el modelo cultural de Axelrod con agentes estáticos, incluyendo la interfaz de control de parámetros:
 
-  * Número de rasgos culturales (\texttt{features})
-  * Número de valores posibles por rasgo (\texttt{traits})
-  * Radio de interacción (\texttt{interaction-radius})
+  * Número de rasgos culturales (features)
+  * Número de valores posibles por rasgo (traits)
+  * Radio de interacción (interaction-radius)
 
 El modelo incluye además la medición en tiempo real de la **diversidad cultural global**.
 
